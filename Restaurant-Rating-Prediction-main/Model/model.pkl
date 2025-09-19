@@ -1,0 +1,3 @@
+import pickle
+model = pickle.load(open("Model/model.pkl", "rb"))
+print("✅ Model loaded successfully")

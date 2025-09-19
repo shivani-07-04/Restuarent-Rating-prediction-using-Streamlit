@@ -1,0 +1,6 @@
+online_order,book_table,votes,location,cuisines,approx_cost(for two people),listed_in(type),type,rate
+Yes,No,123,Indiranagar,North Indian,400,Dine-out,Quick Bites,4.2
+No,Yes,456,Whitefield,Chinese,600,Delivery,Casual Dining,3.8
+Yes,Yes,789,MG Road,Italian,800,Dine-out,Cafe,4.5
+No,No,234,HSR,South Indian,200,Delivery,Quick Bites,3.6
+Yes,No,150,Koramangala,North Indian,300,Cafes,Cafe,4.1
